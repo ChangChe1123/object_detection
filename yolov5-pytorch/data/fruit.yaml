@@ -1,0 +1,7 @@
+# train and val data
+train: ./data/train/images/
+val: ./data/train/images/
+# number of classes
+nc: 3
+# class names
+names: ["apple", "mango", "orange"]
